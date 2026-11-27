@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --ink: #17221d; --green: #146b4a; --lime: #dff36b; --cream: #f4f5ef; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--cream); color: var(--ink); }
+button, input { font: inherit; }
+::selection { background: #dff36b; }
